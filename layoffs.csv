@@ -1,0 +1,11 @@
+company,location,industry,total_laid_off,date,stage,country
+Google,California,Tech,12000,2023-01-20,Post-IPO,USA
+Amazon,Washington,Tech,18000,2023-02-01,Post-IPO,USA
+Meta,California,Tech,11000,2022-11-09,Post-IPO,USA
+Microsoft,Washington,Tech,10000,2023-01-18,Post-IPO,USA
+Twitter,California,Tech,3700,2022-11-04,Post-IPO,USA
+Byju's,Bangalore,EdTech,2500,2023-06-01,Series D,India
+Swiggy,Bangalore,FoodTech,380,2023-01-20,Series E,India
+Ola,Bangalore,Transport,200,2023-03-01,Series F,India
+Flipkart,Bangalore,Ecommerce,1100,2023-05-10,Post-IPO,India
+Stripe,Remote,FinTech,1100,2022-11-03,Private,USA
